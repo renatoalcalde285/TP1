@@ -14,6 +14,9 @@ import {
 
 export default function AuditDashboardPage() {
 
+  const API_URL =
+  import.meta.env.VITE_API_URL;
+
   const navigate =
     useNavigate();
 
@@ -509,7 +512,7 @@ export default function AuditDashboardPage() {
         >
 
           <img
-            src={`http://localhost:8000/documents/${selectedDocument.id_documento}/image`}
+            src={`${API_URL}/documents/${selectedDocument.id_documento}/image`}
             alt={`DOC-${selectedDocument.id_documento}`}
             style={{
               width: "100%",

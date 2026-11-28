@@ -19,6 +19,8 @@ export default function ReviewPage() {
   const { documentId } = useParams();
   const navigate = useNavigate();
 
+  const API_URL =
+  import.meta.env.VITE_API_URL;
   const [data, setData] = useState<any>(null);
   const [campos, setCampos] = useState<any>({});
   const [loading, setLoading] = useState(true);
@@ -476,7 +478,7 @@ export default function ReviewPage() {
               <div className="image-container">
 
                 <img
-                  src={`http://localhost:8000/documents/${documentId}/image`}
+                  src={`${API_URL}/documents/${documentId}/image`}
                   alt="Documento médico original"
                 />
 
