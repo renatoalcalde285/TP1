@@ -13,7 +13,7 @@ async def lifespan(app: FastAPI):
 
     ensure_bucket()
 
-    #create_tables()
+    create_tables()
 
 
     yield
